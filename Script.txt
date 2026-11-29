@@ -13,7 +13,6 @@ far
 Cur
 cloud
 dam
-to
 wait
 sw
 file
