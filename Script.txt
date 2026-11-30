@@ -15,7 +15,6 @@ cloud
 dam
 wait
 sw
-file
 cool
 Heroo
 shell
