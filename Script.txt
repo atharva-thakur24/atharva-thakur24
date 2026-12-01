@@ -6,7 +6,6 @@ Software
 sure
 final
 leet
-Hakl
 stdy
 game
 far
